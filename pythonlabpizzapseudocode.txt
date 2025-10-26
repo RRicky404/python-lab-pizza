@@ -1,0 +1,28 @@
+Pizza Lab Pseudocode Code
+
+1. Prompt the user to enter:
+   - Pizza size (small or large)
+   - Number of additional toppings
+   - Delivery distance in miles
+
+2. Determine the base cost:
+   IF size is "small":
+       base_price = 8
+   ELSE IF size is "large":
+       base_price = 12
+   ELSE:
+       print invalid size
+
+3. Calculate the toppings cost:
+   topping_cost = number_of_toppings * 1
+
+4. Calculate the delivery fee:
+   IF distance <= 5:
+       delivery_fee = 2
+   ELSE:
+       delivery_fee = 2 + (distance - 5) * 1
+
+5. Add up all the costs:
+   total_cost = base_price + topping_cost + delivery_fee
+
+6. Display the total cost using formatted text (f-string)
